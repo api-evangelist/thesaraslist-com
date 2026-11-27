@@ -64,28 +64,24 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Sara's List is a job board focused on startup roles that offer equity, targeting wealth-building opportunities for early-stage employees. The platform curates remote, on-site and hybrid positions across fintech, SaaS, AI and other growth sectors, providing filters for location, experience level, salary and stock options. It aims to connect talent with high-growth companies where early contributors can share in future success.
+Sara's List is a job board platform that connects early‑stage startup talent with equity‑sharing opportunities. It curates roles at growth‑stage companies, allowing employees to build real wealth through stock options. The site offers remote, on‑site and hybrid listings across industries, and provides filters for location, experience level, and compensation. Sara's List also features company spotlights, a weekly newsletter, and resources for job seekers to stay informed about emerging opportunities.
 
-**Areas:** Job Board · Startup Jobs · Equity Compensation · Remote Jobs · Growth‑stage Companies
+**Areas:** Job Board · Startup Jobs · Equity Compensation · Remote Jobs
 
 ## Sara's List on APIs.io
 
 Everything profiled for Sara's List is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/thesaraslist-com/](https://apis.io/providers/thesaraslist-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (4)
 
-- [Sara's List API](https://apis.io/apis/thesaraslist-com/saras-list-api/) — Read-only API of Sara's List providing company data.
-- [Sara's List API V1 API](https://apis.io/apis/thesaraslist-com/sara-s-list-api-v1-api/) — The read-only API of Sara's List. Send your key in the X-Api-Key header. A Pro key also reads the roles inside the 24 hour early-access window. Attribute…
+- [Sara's List Company Endpoints API](https://apis.io/apis/thesaraslist-com/thesaraslist-com-companyendpoints-api/) — The CompanyEndpoints API from Sara's List — 3 operation(s) for companyendpoints.
+- [Sara's List Job Endpoints API](https://apis.io/apis/thesaraslist-com/thesaraslist-com-jobendpoints-api/) — The JobEndpoints API from Sara's List — 2 operation(s) for jobendpoints.
+- [Sara's List Meta Endpoints API](https://apis.io/apis/thesaraslist-com/thesaraslist-com-metaendpoints-api/) — The MetaEndpoints API from Sara's List — 2 operation(s) for metaendpoints.
+- [Sara's List Saras List.Web API](https://apis.io/apis/thesaraslist-com/thesaraslist-com-saraslist-web-api/) — The SarasList.Web API from Sara's List — 11 operation(s) for saraslist.web.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### Governance rules (1)
-
-Spectral rulesets for the provider's contracts.
-
-- [Sara's List API Rules](https://apis.io/rules/thesaraslist-com/thesaraslist-com-rules/)
 
 #### Security (1)
 
@@ -98,7 +94,6 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://thesaraslist.com/)
-- [API reference](https://thesaraslist.com/developers)
 - [Pricing](https://thesaraslist.com/jobs/pricing-operations-lead-decagon-san-francisco-ca-464ebf00)
 - [Blog](https://thesaraslist.com/blog)
 - [Security](https://thesaraslist.com/tags/security)
@@ -107,18 +102,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 35.6** — thin · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 25.7** — emerging · rubric 0.27.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
-| Contract quality | 30.7 |
-| Contract governance | 79.1 |
-| Operational transparency | 9.5 |
-| Developer ergonomics | 9.5 |
-| Access clarity | 36.2 |
+| Discoverability | 58.9 |
+| Contract quality | 37.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 2.4 |
+| Access clarity | 44.7 |
 
-**Agent readiness 18.5** — agent-aware
+**Agent readiness 15.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -134,7 +129,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | signal |
+| Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -142,13 +137,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | — |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/thesaraslist-com/](https://apis.io/providers/thesaraslist-com/).
 
